@@ -14,6 +14,7 @@ export interface SolutionItem {
   description: string;
   buttonText: string;
   whatsappMessage: string;
+  videoUrl?: string; // Direct MP4/WebM URL, YouTube, Vimeo, Loom, etc.
 }
 
 export interface BrandContactInfo {
@@ -55,8 +56,8 @@ export const visualIdentityPackages: PackageItem[] = [
     features: [
       "Tudo do Essencial",
       "Ícone da marca",
-      "Cartão de visita",
-      "Papel timbrado",
+      "Arte cartão de visitas",
+      "Arte papel timbrado",
       "Arquivo editável da logo no Canva",
     ],
     buttonText: "Escolher Profissional",
@@ -86,6 +87,7 @@ export const digitalSolutions: SolutionItem[] = [
       "Apresentação digital moderna com informações, contatos, redes sociais e botões interativos.",
     buttonText: "Solicitar orçamento",
     whatsappMessage: "Olá! Gostaria de solicitar um orçamento para o Cartão Digital Interativo.",
+    videoUrl: "https://res.cloudinary.com/dfbsag282/video/upload/v1787579952/card__grmxzj.mp4",
   },
   {
     id: "link-na-bio",
@@ -94,13 +96,6 @@ export const digitalSolutions: SolutionItem[] = [
       "Página personalizada para reunir links, redes sociais, contatos, produtos e canais de atendimento.",
     buttonText: "Solicitar orçamento",
     whatsappMessage: "Olá! Gostaria de solicitar um orçamento para a página de Link na Bio personalizada.",
-  },
-  {
-    id: "portfolio-vivo",
-    title: "PORTFÓLIO VIVO",
-    description:
-      "Portfólio digital moderno para apresentar trabalhos, projetos e serviços de forma profissional.",
-    buttonText: "Solicitar orçamento",
-    whatsappMessage: "Olá! Gostaria de solicitar um orçamento para o Portfólio Vivo.",
+    videoUrl: "https://res.cloudinary.com/dfbsag282/video/upload/v1787579366/bio_jg6xub.mp4",
   },
 ];
